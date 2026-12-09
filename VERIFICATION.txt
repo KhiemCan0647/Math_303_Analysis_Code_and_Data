@@ -1,0 +1,21 @@
+MATH 303 CODE AND DATA PACKAGE — VERIFICATION
+Collected and checked: December 7, 2026
+
+The convenience runner was executed successfully from a clean extracted-style copy, with an unrelated working directory. No files outside the package were used as analysis inputs.
+
+- model_coefficients.csv: same rows/columns and values within rtol=1e-10, atol=1e-12; maximum absolute numeric difference 0.
+- model_summary.csv: same rows/columns and values within rtol=1e-10, atol=1e-12; maximum absolute numeric difference 0.
+- fitted_curves.csv: same rows/columns and values within rtol=1e-10, atol=1e-12; maximum absolute numeric difference 0.
+- bouts_2022.csv: same rows/columns and values within rtol=1e-10, atol=1e-12; maximum absolute numeric difference 0.
+- shots_2022.csv: same rows/columns and values within rtol=1e-10, atol=1e-12; maximum absolute numeric difference 0.
+- data_issues_2022.csv: same rows/columns and values within rtol=1e-10, atol=1e-12; maximum absolute numeric difference 0.
+- Both-year coefficient vectors, full clustered covariance matrices, standard errors and interaction p-values match saved results.
+- All six paired figures regenerated in PDF and PNG; the preview PDF has six pages. The original plotting script verified that all 1,428 bouts and 2,000 fitted values are represented.
+- All preserved source scripts, datasets and plots match the bytes copied from their saved source files/archives.
+- Every included Python source file passed syntax compilation.
+- 2026 CSV/workbook regression inputs agree with the reference table used by the report (716 rows).
+- Main data counts verified: 2022 = 712 bouts / 3,560 shots; 2026 = 716 bouts / 3,580 shots. All three supplied Excel workbooks opened successfully.
+
+Environment: Python 3.12.16; numpy 2.3.5, pandas 2.2.3, scipy 1.17.0, matplotlib 3.10.8, openpyxl 3.1.5, PyMuPDF 1.26.6.
+
+Scope: this checks faithful numerical reproduction and package completeness. It is not a new validation of the statistical model or a causal study. The JavaScript workbook builder and MATLAB import examples are preserved but were not rerun for this package. The exploratory dataset and earlier men-only secondary race tables were not revalidated.

@@ -1,0 +1,42 @@
+[
+  {
+    "event": "Men",
+    "athletes": 89,
+    "bouts": 356,
+    "shots": 1780,
+    "hits": 1465,
+    "misses": 315,
+    "leading_zero_codes": 68,
+    "raw_intervals": 1780,
+    "assigned_intervals": 1780,
+    "interval_issues": [],
+    "sha256": "3317a9db1f10a2f7fe43663bbe8204fca6ac2451f1ce07e5897a481c78294bd7"
+  },
+  {
+    "event": "Women",
+    "athletes": 90,
+    "bouts": 360,
+    "shots": 1800,
+    "hits": 1499,
+    "misses": 301,
+    "leading_zero_codes": 65,
+    "raw_intervals": 1799,
+    "assigned_intervals": 1795,
+    "interval_issues": [
+      {
+        "athlete_id": "W019",
+        "name": "Maria Remenova",
+        "bout": 4,
+        "source_line": 1147,
+        "raw_intervals": [
+          11.7,
+          2.3,
+          1.9,
+          1.8
+        ],
+        "action": "Five chronological interval cells left blank because the missing position is unknown. Original four values retained in source_interval_text."
+      }
+    ],
+    "sha256": "87a51721aec464620a65abb160419172ca370c82e0d22c0d6425409ee9824ab0"
+  }
+]

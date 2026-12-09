@@ -1,0 +1,267 @@
+All 356 bout miss counts agree with Final Result. No values altered to force agreement. Differences below are Source_Loops shooting totals minus sums of displayed bout times (seconds):
+[
+  {
+    "athlete_id": "M2026_058",
+    "source_total_s": 125,
+    "bout_sum_s": 125.1,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_062",
+    "source_total_s": 109,
+    "bout_sum_s": 109.1,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_027",
+    "source_total_s": 106.4,
+    "bout_sum_s": 106.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_046",
+    "source_total_s": 118.2,
+    "bout_sum_s": 118.3,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_054",
+    "source_total_s": 112.4,
+    "bout_sum_s": 112.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_048",
+    "source_total_s": 101.4,
+    "bout_sum_s": 101.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_056",
+    "source_total_s": 108.6,
+    "bout_sum_s": 108.7,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_068",
+    "source_total_s": 104.9,
+    "bout_sum_s": 105,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_032",
+    "source_total_s": 107.1,
+    "bout_sum_s": 107,
+    "difference_s": 0.1
+  },
+  {
+    "athlete_id": "M2026_083",
+    "source_total_s": 84,
+    "bout_sum_s": 84.1,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_024",
+    "source_total_s": 116.3,
+    "bout_sum_s": 116.5,
+    "difference_s": -0.2
+  },
+  {
+    "athlete_id": "M2026_042",
+    "source_total_s": 99.6,
+    "bout_sum_s": 99.7,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_026",
+    "source_total_s": 115.4,
+    "bout_sum_s": 115.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_013",
+    "source_total_s": 107.8,
+    "bout_sum_s": 107.9,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_055",
+    "source_total_s": 118.4,
+    "bout_sum_s": 118.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_057",
+    "source_total_s": 107,
+    "bout_sum_s": 107.1,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_036",
+    "source_total_s": 102.4,
+    "bout_sum_s": 102.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_018",
+    "source_total_s": 127.8,
+    "bout_sum_s": 127.9,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_028",
+    "source_total_s": 117.7,
+    "bout_sum_s": 117.8,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_035",
+    "source_total_s": 105.8,
+    "bout_sum_s": 105.9,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_039",
+    "source_total_s": 138.7,
+    "bout_sum_s": 138.8,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_086",
+    "source_total_s": 114.5,
+    "bout_sum_s": 114.6,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_020",
+    "source_total_s": 127.7,
+    "bout_sum_s": 127.8,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_009",
+    "source_total_s": 151,
+    "bout_sum_s": 151.1,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_060",
+    "source_total_s": 109.4,
+    "bout_sum_s": 109.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_002",
+    "source_total_s": 150,
+    "bout_sum_s": 150.1,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_037",
+    "source_total_s": 110.7,
+    "bout_sum_s": 110.6,
+    "difference_s": 0.1
+  },
+  {
+    "athlete_id": "M2026_076",
+    "source_total_s": 117.8,
+    "bout_sum_s": 117.9,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_067",
+    "source_total_s": 112.4,
+    "bout_sum_s": 112.6,
+    "difference_s": -0.2
+  },
+  {
+    "athlete_id": "M2026_073",
+    "source_total_s": 119.3,
+    "bout_sum_s": 119.4,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_049",
+    "source_total_s": 107.1,
+    "bout_sum_s": 107.2,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_064",
+    "source_total_s": 115.4,
+    "bout_sum_s": 115.5,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_003",
+    "source_total_s": 124.9,
+    "bout_sum_s": 125,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_075",
+    "source_total_s": 128.1,
+    "bout_sum_s": 128.2,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_029",
+    "source_total_s": 131.1,
+    "bout_sum_s": 131.3,
+    "difference_s": -0.2
+  },
+  {
+    "athlete_id": "M2026_088",
+    "source_total_s": 108.5,
+    "bout_sum_s": 108.4,
+    "difference_s": 0.1
+  },
+  {
+    "athlete_id": "M2026_019",
+    "source_total_s": 117.9,
+    "bout_sum_s": 118,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_021",
+    "source_total_s": 119.8,
+    "bout_sum_s": 119.9,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_010",
+    "source_total_s": 107.3,
+    "bout_sum_s": 107.4,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_079",
+    "source_total_s": 133.7,
+    "bout_sum_s": 133.8,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_081",
+    "source_total_s": 120.5,
+    "bout_sum_s": 120.6,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_087",
+    "source_total_s": 119.3,
+    "bout_sum_s": 119.4,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_085",
+    "source_total_s": 120.2,
+    "bout_sum_s": 120.3,
+    "difference_s": -0.1
+  },
+  {
+    "athlete_id": "M2026_089",
+    "source_total_s": 108.3,
+    "bout_sum_s": 108.4,
+    "difference_s": -0.1
+  }
+]

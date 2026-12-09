@@ -1,0 +1,1 @@
+Earlier saved shooting dataset retained for completeness. It was not used in the 2022/2026 Olympic report analysis and is not read by any final-model script. It was copied unchanged and its values were not independently revalidated when this package was assembled.

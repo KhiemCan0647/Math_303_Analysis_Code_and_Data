@@ -1,0 +1,36 @@
+table_or_topic,variable,definition
+Bouts + Shots,athlete_id,Text. Event-specific ID built from M or W plus the source bib. Use this to group repeated observations.
+Bouts + Shots,event,"Men or Women. Individual event, 20 km or 15 km respectively. One race per event in these files."
+Bouts + Shots,bout,Integer 1–4. One five-shot visit to the range.
+Bouts + Shots,position,"Prone for bouts 1 and 3, Standing for bouts 2 and 4. Derived from the Individual sequence."
+Bouts,shooting_time_s,"Numeric seconds. Source Time for that bout: total shooting-mat time, excluding miss penalties. Use as t in the outline."
+Bouts,hits,Count 0–5. Number of nonzero digits in target_code.
+Bouts,misses,Count 0–5. Five minus hits. Equivalent to the number of zeros in target_code.
+Bouts,accuracy,"Hits divided by five, stored as a proportion from 0 to 1. Excel displays a percentage."
+Bouts,standing,1 = standing; 0 = prone. Optional numeric model indicator.
+Bouts,late_bout,"1 = bout 3 or 4; 0 = bout 1 or 2. Race progression indicator, not a direct fatigue measurement."
+Bouts,family_name / given_name,Names preserved from the shooting export.
+Bouts,nation,Three-letter nation code preserved from the source.
+Bouts,bib,Integer bib number from the source. Not unique across the two events.
+Bouts,lane,Integer shooting-lane number for this bout.
+Bouts,target_code,"Five-character TEXT code in target order, left to right. Zero means unhit. A nonzero digit gives the shot number that hit that target. Preserve leading zeros."
+Bouts,shot_1_interval_s,"Numeric seconds. Initial interval before the first shot, including preparation. The exact timing trigger is not established by the text export."
+Bouts,shot_2_interval_s … shot_5_interval_s,"Numeric seconds between successive shots, in chronological order."
+Bouts,source_rank,Rank column copied from the Shooting table. Kept for provenance; not an independent measure of shooting ability.
+Shots,shot_number,"Chronological shot number, 1–5 within a bout."
+Shots,interval_s,"Source interval for this chronological shot, in seconds. The first interval includes preparation."
+Shots,hit,"1 if shot_number appears among the nonzero target-code digits, otherwise 0."
+Shots,target_index_hit,Index 1–5 from left to right for the hit target; blank for misses. Does not identify the intended target of a miss.
+Bouts,interval_count,"Number of intervals in the source. Five except W019, bout 4, which has four."
+Bouts + Shots,interval_status,"complete or ambiguous_sequence. For W019 bout 4, the missing interval position is unknown, so all five chronological interval cells are blank."
+Bouts,source_interval_text,"Original trimmed interval line. Preserves the four values for Maria Remenova, bout 4: 11.7s 2.3s 1.9s 1.8s."
+Model use,Response,"For bout-level logistic regression, use hits and misses as binomial counts out of five. Keep athlete_id to account for repeated bouts."
+Model use,Expected cost,"After fitting p(t, position), compute C = t + 300(1 − p). Observed accuracy is not a fitted probability. No regression or expected-cost predictions are included."
+Model use,Interpretation,Time–accuracy curves are associations. Event differences can reflect race conditions. Fit on observed shooting-time ranges.
+Source,Men,Olympic Winter Games - 2026-02-10 1330 - Shooting.txt
+Source,Women,Olympic Winter Games - 2026-02-10 1330 - Shooting (Women).txt
+Source,Scope,Only the two supplied Shooting exports were parsed. Other race tables were not read or merged for this conversion.
+Source,Dates,Filenames are preserved as supplied. The timestamp repeated in both filenames was not used to assign an event date.
+Checks,Coverage,"89 men and 90 women; 716 complete bout times/codes and 3,580 shot outcomes. Source has 3,579 intervals; 3,575 are assigned to shots, with four retained unassigned."
+Checks,Consistency,All target codes contain five valid digits with unique nonzero shot numbers. Decoded shot hits reconcile to bout hits for every record.
+Checks,External results,Checks are internal to the Shooting tables. Miss counts were not cross-checked against other race tables in this conversion.
